@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PreferenceRecord",
+  "type": "object",
+  "required": ["prompt", "chosen", "rejected", "metadata"],
+  "properties": {
+    "prompt": { "type": "object" },
+    "chosen": { "type": "string" },
+    "rejected": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "venue": { "type": "string" },
+        "mode": {
+          "type": "string",
+          "enum": ["abstract", "introduction", "both"]
+        },
+        "preference_reason": { "type": "string" }
+      }
+    }
+  }
+}

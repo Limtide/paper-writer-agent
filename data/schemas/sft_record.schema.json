@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SFTRecord",
+  "type": "object",
+  "required": ["instruction", "input", "output", "metadata"],
+  "properties": {
+    "instruction": { "type": "string" },
+    "input": { "type": "object" },
+    "output": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "venue": { "type": "string" },
+        "mode": {
+          "type": "string",
+          "enum": ["abstract", "introduction", "both"]
+        },
+        "source": { "type": "string" },
+        "quality_label": { "type": "string" }
+      }
+    }
+  }
+}

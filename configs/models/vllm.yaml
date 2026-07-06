@@ -1,0 +1,4 @@
+provider: vllm
+default_model: local-adapter
+status: reserved
+purpose: Local served backend for venue-specific LoRA/QLoRA adapters.

@@ -1,0 +1,4 @@
+provider: ollama
+default_model: llama3.1
+status: reserved
+purpose: Local model backend for later open-source deployment.

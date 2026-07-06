@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaperContext",
+  "type": "object",
+  "required": ["source_path", "source_type"],
+  "properties": {
+    "source_path": { "type": "string" },
+    "source_type": {
+      "type": "string",
+      "enum": ["latex_project", "latex_file", "pdf"]
+    },
+    "title": { "type": "string" },
+    "abstract_draft": { "type": "string" },
+    "introduction_draft": { "type": "string" },
+    "sections": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "facts": {
+      "type": "object",
+      "properties": {
+        "problem_setting": { "type": "string" },
+        "research_gap": { "type": "string" },
+        "method": { "type": "string" },
+        "contributions": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "experiments": { "type": "string" },
+        "results": { "type": "string" },
+        "limitations": { "type": "string" }
+      }
+    }
+  }
+}

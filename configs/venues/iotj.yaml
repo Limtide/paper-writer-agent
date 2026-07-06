@@ -1,0 +1,17 @@
+name: iotj
+display_name: IEEE Internet of Things Journal
+output_language: English
+abstract_style:
+  - "Highlight IoT system setting, sensing, networking, edge intelligence, security, or energy constraints."
+  - "Tie the method to scalable and practical IoT operation."
+  - "Make performance metrics and deployment assumptions visible."
+introduction_style:
+  - "Keep IoT background concise and quickly move to the concrete system challenge."
+  - "Clarify coupling among communication, computation, sensing, energy, security, or mobility."
+  - "State contributions in system, algorithm, and evaluation terms."
+critic_focus:
+  - "IoT system specificity"
+  - "Metric relevance"
+  - "Scalability and practicality"
+  - "Contribution closure"
+notes: "Venue profile for an IoT-J-style agent."

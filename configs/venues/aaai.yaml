@@ -1,0 +1,17 @@
+name: aaai
+display_name: AAAI Conference on Artificial Intelligence
+output_language: English
+abstract_style:
+  - "State the AI problem and learning or reasoning challenge early."
+  - "Make the method contribution technically explicit, not only application-driven."
+  - "Keep empirical claims tied to benchmarks, ablations, or clear evaluation settings."
+introduction_style:
+  - "Move quickly from task motivation to the AI challenge."
+  - "Explain why existing modeling, optimization, or learning assumptions are insufficient."
+  - "Emphasize algorithmic novelty, generality, and evidence."
+critic_focus:
+  - "AI contribution clarity"
+  - "Benchmark and ablation support"
+  - "Novelty beyond application"
+  - "Method-gap fit"
+notes: "Venue profile for an AAAI-style agent. Training adapters are planned for later phases."

@@ -1,0 +1,18 @@
+default_output_language: English
+default_output_format: latex
+default_model_provider: openai
+default_venue: generic
+
+paths:
+  library_root: data/library
+  output_root: outputs
+  prompts_root: prompts
+
+generation:
+  require_claim_grounding: true
+  allow_unsupported_claims: false
+  preserve_latex: true
+  support_modes:
+    - abstract
+    - introduction
+    - both

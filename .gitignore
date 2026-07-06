@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+outputs/
+data/library/manifest.jsonl
+data/raw/
+data/parsed/
+data/patterns/
+data/sft/
+data/preferences/

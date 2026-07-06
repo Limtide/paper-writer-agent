@@ -1,0 +1,17 @@
+name: tie
+display_name: IEEE Transactions on Industrial Electronics
+output_language: English
+abstract_style:
+  - "Foreground industrial system constraints, control, optimization, reliability, or deployment relevance."
+  - "State the proposed method with enough engineering specificity."
+  - "Report validation evidence without overclaiming."
+introduction_style:
+  - "Connect the problem to practical industrial electronics or intelligent industrial systems."
+  - "Make constraints, robustness, efficiency, or real-time feasibility explicit."
+  - "Use contribution bullets that separate modeling, algorithm, and validation."
+critic_focus:
+  - "Engineering practicality"
+  - "Constraint and robustness clarity"
+  - "Experimental support"
+  - "Industrial relevance"
+notes: "Venue profile for a TIE-style agent."

@@ -1,0 +1,17 @@
+name: generic
+display_name: Generic Research Venue
+output_language: English
+abstract_style:
+  - "Use 5-7 compact sentences with clear motivation, gap, method, evidence, and contribution closure."
+  - "Avoid generic openings and unsupported superiority claims."
+introduction_style:
+  - "Use a narrow task-serving background instead of broad field narration."
+  - "Group prior work by limitation rather than listing papers chronologically."
+  - "End with concrete contributions tied to modeling, method, system, or validation."
+critic_focus:
+  - "Title alignment"
+  - "Gap specificity"
+  - "Method specificity"
+  - "Contribution closure"
+  - "Claim support"
+notes: "Fallback venue profile."

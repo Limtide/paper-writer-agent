@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-writer-agent"
+version = "0.1.0"
+description = "Trainable agents for generating paper Abstract and Introduction sections from full paper context."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Paper Writer Agent contributors" }
+]
+keywords = ["paper-writing", "abstract", "introduction", "rag", "agents", "lora", "dpo"]
+dependencies = []
+
+[project.optional-dependencies]
+openai = ["openai>=1.0.0"]
+pdf = ["pypdf>=4.0.0"]
+web = ["fastapi>=0.110.0", "uvicorn>=0.27.0", "python-multipart>=0.0.9"]
+train = [
+  "accelerate>=0.30.0",
+  "datasets>=2.19.0",
+  "peft>=0.11.0",
+  "transformers>=4.41.0",
+  "trl>=0.8.0"
+]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+paper-writer = "paper_writer_agent.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
