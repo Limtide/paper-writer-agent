@@ -114,6 +114,21 @@ For OpenAI, set:
 OPENAI_API_KEY=...
 ```
 
+## Development Environment
+
+Create the default runtime environment:
+
+```bash
+conda env create -f environment.yml
+```
+
+Create the development environment with testing, PDF, OpenAI, and Web/API dependencies:
+
+```bash
+conda env create -f environment-dev.yml
+conda activate paper-writer-agent-dev
+```
+
 ## Input Strategy
 
 Preferred input order:
